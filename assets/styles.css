@@ -1,0 +1,218 @@
+/* AI StudyMate - Modern EdTech SaaS Design System */
+
+:root {
+  --sm-accent: #4f46e5;
+  --sm-accent-soft: rgba(79, 70, 229, 0.14);
+  --sm-teal: #0ea5e9;
+  --sm-success: #10b981;
+  --sm-warning: #f59e0b;
+  --sm-danger: #ef4444;
+  --sm-border: rgba(148, 163, 184, 0.2);
+  --sm-card-bg: rgba(148, 163, 184, 0.06);
+  --sm-card-hover: rgba(148, 163, 184, 0.1);
+}
+
+/* Main layout refinement */
+.block-container {
+  padding-top: 1.75rem !important;
+  padding-bottom: 3rem !important;
+  max-width: 1220px !important;
+}
+
+/* Sidebar branding */
+.sm-brand-box {
+  padding: 0.75rem 0.25rem 1rem 0.25rem;
+  border-bottom: 1px solid var(--sm-border);
+  margin-bottom: 1rem;
+}
+
+.sm-brand-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.sm-brand-tagline {
+  font-size: 0.78rem;
+  opacity: 0.75;
+  margin-top: 0.25rem;
+  line-height: 1.35;
+}
+
+/* Page header */
+.sm-page-header {
+  padding: 1.15rem 1.4rem;
+  border-radius: 14px;
+  border: 1px solid var(--sm-border);
+  background: var(--sm-card-bg);
+  margin-bottom: 1.25rem;
+}
+
+.sm-page-header h1 {
+  font-size: 1.55rem !important;
+  font-weight: 700 !important;
+  margin: 0 0 0.25rem 0 !important;
+  letter-spacing: -0.02em;
+}
+
+.sm-page-header p {
+  margin: 0;
+  opacity: 0.78;
+  font-size: 0.92rem;
+}
+
+/* Metric KPI cards */
+.sm-kpi-card {
+  border: 1px solid var(--sm-border);
+  background: var(--sm-card-bg);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+  height: 100%;
+}
+
+.sm-kpi-card:hover {
+  border-color: rgba(79, 70, 229, 0.45);
+}
+
+.sm-kpi-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+  margin-bottom: 0.35rem;
+}
+
+.sm-kpi-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.sm-kpi-sub {
+  font-size: 0.78rem;
+  opacity: 0.68;
+  margin-top: 0.35rem;
+}
+
+/* Generic content card */
+.sm-card {
+  border: 1px solid var(--sm-border);
+  background: var(--sm-card-bg);
+  border-radius: 14px;
+  padding: 1.15rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.sm-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Status pills */
+.sm-badge {
+  display: inline-block;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.sm-badge-success {
+  background: rgba(16, 185, 129, 0.14);
+  color: #10b981;
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.sm-badge-warning {
+  background: rgba(245, 158, 11, 0.14);
+  color: #f59e0b;
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.sm-badge-danger {
+  background: rgba(239, 68, 68, 0.14);
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.sm-badge-info {
+  background: rgba(14, 165, 233, 0.14);
+  color: #0ea5e9;
+  border-color: rgba(14, 165, 233, 0.3);
+}
+
+/* Source citation card */
+.sm-citation-card {
+  border-left: 3px solid var(--sm-accent);
+  background: var(--sm-card-bg);
+  border-radius: 0 10px 10px 0;
+  padding: 0.7rem 0.9rem;
+  margin-top: 0.5rem;
+  font-size: 0.86rem;
+}
+
+.sm-citation-meta {
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Flashcard presentation */
+.sm-flashcard {
+  border: 1px solid rgba(79, 70, 229, 0.35);
+  background: var(--sm-card-bg);
+  border-radius: 18px;
+  padding: 2.2rem 1.8rem;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+  margin: 0.75rem 0 1rem 0;
+}
+
+.sm-flashcard-side {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: #818cf8;
+  margin-bottom: 0.75rem;
+}
+
+.sm-flashcard-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.45;
+  max-width: 720px;
+}
+
+.sm-flashcard-sub {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 0.9rem;
+  max-width: 680px;
+}
+
+/* Sidebar radio styling */
+div[data-testid="stSidebar"] .stRadio > div {
+  gap: 0.25rem;
+}
+
+div[data-testid="stSidebar"] .stRadio label {
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  transition: background 0.15s ease;
+}
+
+div[data-testid="stSidebar"] .stRadio label:hover {
+  background: var(--sm-card-hover);
+}
